@@ -2,7 +2,9 @@
 
 This repository has my template library so that anyone can see it and so that I can access it from anywhere.
 
-The CSES problem set can be found [here](https://cses.fi/problemset/). I have solutions to some of them in this repository (spefically dynamic programming, range queries and tree algorithms).
+The CSES problem set can be found [here](https://cses.fi/problemset/). I have solutions to 162 of them in this repository, organised by section.
+
+The INOI and ZCO folders have solutions to past Indian olympiad problems from [INOIPRAC](https://www.codechef.com/INOIPRAC) and [ZCOPRAC](https://www.codechef.com/ZCOPRAC).
 
 This is [cp-algorithms](https://cp-algorithms.com/). It has explanations as well as sample problems for many topics.
 
